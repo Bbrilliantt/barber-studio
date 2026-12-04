@@ -1,0 +1,511 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: #101010;
+    color: #fff;
+}
+
+header {
+    background: #080808;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #333;
+}
+
+header h1 {
+    color: #d4af37;
+    font-size: 28px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #d4af37;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+    background: linear-gradient(90deg, #101010 35%, #10101099),
+    url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=1600');
+    background-size: cover;
+    background-position: center;
+}
+
+.hero h2 {
+    font-size: 58px;
+    max-width: 650px;
+    line-height: 1.15;
+}
+
+.hero p {
+    color: #ccc;
+    margin: 22px 0;
+    font-size: 17px;
+}
+
+.btn {
+    display: inline-block;
+    background: #d4af37;
+    color: #111;
+    padding: 14px 28px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+section {
+    padding: 80px 8%;
+}
+
+section h2 {
+    color: #d4af37;
+    margin-bottom: 25px;
+    font-size: 34px;
+}
+
+.services {
+    text-align: center;
+    background: #171717;
+}
+
+.services > p {
+    color: #aaa;
+    margin-bottom: 40px;
+}
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    background: #222;
+    padding: 40px 25px;
+    border: 1px solid #393939;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    border-color: #d4af37;
+}
+
+.service-card h3 {
+    color: #d4af37;
+    margin-bottom: 18px;
+    font-size: 22px;
+}
+
+.service-card p {
+    color: #bbb;
+    margin-bottom: 25px;
+}
+
+.service-card h4 {
+    font-size: 24px;
+    color: white;
+}
+
+/* PREMIUM UPGRADE */
+
+html {
+    scroll-behavior: smooth;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header h1 span {
+    color: white;
+}
+
+.hero > div {
+    animation: fadeUp 1s ease;
+}
+
+.tagline {
+    color: #d4af37;
+    letter-spacing: 5px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero h2 {
+    letter-spacing: 2px;
+    font-weight: 900;
+}
+
+.btn {
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px #d4af3744;
+}
+
+.service-card {
+    cursor: pointer;
+}
+
+.service-card:hover {
+    box-shadow: 0 12px 30px #0008;
+}
+
+#kontak {
+    text-align: center;
+    background: #101010;
+}
+
+#kontak p {
+    color: #aaa;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #101010;
+    color: #888;
+    border-top: 1px solid #333;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE HP */
+
+@media (max-width: 768px) {
+    header {
+        padding: 18px 5%;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav a {
+        margin: 0 8px;
+        font-size: 14px;
+    }
+
+    .hero {
+        min-height: 75vh;
+        padding: 40px 6%;
+    }
+
+    .hero h2 {
+        font-size: 40px;
+    }
+
+    .service-container {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 60px 6%;
+    }
+}
+/* BARBER STUDIO - LUXURY DESIGN */
+
+body {
+    background: #0b0b0b;
+    color: #f5f5f5;
+}
+
+header {
+    background: rgba(8, 8, 8, 0.96);
+    backdrop-filter: blur(15px);
+    padding: 25px 8%;
+}
+
+header h1 {
+    letter-spacing: 3px;
+}
+
+nav a {
+    font-size: 14px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #d4af37;
+    text-shadow: 0 0 12px #d4af37;
+}
+
+.hero {
+    min-height: 90vh;
+    background:
+    linear-gradient(90deg, #080808 5%, #080808cc 45%, #08080822),
+    url('https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=1800');
+    background-size: cover;
+    background-position: center;
+}
+
+.hero h2 {
+    font-size: clamp(45px, 7vw, 85px);
+    letter-spacing: 3px;
+    font-weight: 900;
+}
+
+.hero p {
+    max-width: 450px;
+    line-height: 1.8;
+}
+
+.btn {
+    border-radius: 3px;
+    letter-spacing: 2px;
+    padding: 17px 32px;
+}
+
+.services {
+    background: #111;
+}
+
+.services h2 {
+    font-size: 40px;
+    letter-spacing: 2px;
+}
+
+.service-card {
+    background: linear-gradient(145deg, #242424, #141414);
+    border: 1px solid #393939;
+    padding: 45px 25px;
+    border-radius: 4px;
+}
+
+.service-card h3 {
+    font-size: 23px;
+    letter-spacing: 1px;
+}
+
+.service-card h4 {
+    color: #d4af37;
+    font-size: 28px;
+}
+
+#kontak {
+    padding: 100px 8%;
+    background: linear-gradient(135deg, #171717, #080808);
+}
+
+#kontak h2 {
+    font-size: 42px;
+}
+
+footer {
+    letter-spacing: 1px;
+    font-size: 13px;
+}
+.barber {
+    text-align: center;
+    background: #151515;
+}
+
+.barber > p {
+    color: #aaa;
+    margin-bottom: 35px;
+}
+
+.barber-card {
+    max-width: 380px;
+    margin: auto;
+    background: #222;
+    padding: 20px;
+    border: 1px solid #444;
+}
+
+.barber-card img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+.barber-card h3 {
+    color: #d4af37;
+    margin: 20px 0 10px;
+}
+
+.barber-card p {
+    color: #bbb;
+    line-height: 1.7;
+}
+
+.testimonials {
+    text-align: center;
+    background: #0b0b0b;
+}
+
+.testimonial-card {
+    max-width: 600px;
+    margin: auto;
+    padding: 35px;
+    background: #1d1d1d;
+    border: 1px solid #444;
+    border-radius: 8px;
+}
+
+.testimonial-card h3 {
+    color: #d4af37;
+    margin-bottom: 20px;
+}
+
+.testimonial-card p {
+    color: #ddd;
+    line-height: 1.8;
+}
+
+.testimonial-card h4 {
+    margin-top: 20px;
+    color: hsl(46, 65%, 52%);
+}
+.booking {
+    background: #151515;
+    text-align: center;
+}
+
+.booking > p {
+    color: #aaa;
+    margin-bottom: 35px;
+}
+
+.booking-form {
+    max-width: 550px;
+    margin: auto;
+    background: #222;
+    padding: 35px;
+    border: 1px solid #444;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.booking-form label {
+    display: block;
+    margin: 18px 0 8px;
+    color: #d4af37;
+}
+
+.booking-form input,
+.booking-form select {
+    width: 100%;
+    padding: 14px;
+    background: #111;
+    border: 1px solid #444;
+    color: white;
+    border-radius: 5px;
+}
+
+.booking-form button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 16px;
+    background: #d4af37;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.booking-form button:hover {
+    background: white;
+}
+
+@media(max-width: 600px) {
+    .booking-form {
+        padding: 20px;
+    }
+}
+/* RESPONSIVE UNTUK HP */
+@media screen and (max-width: 768px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    header {
+        padding: 15px 5%;
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    section {
+        padding: 50px 5%;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+
+    p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .container {
+        width: 100%;
+        padding: 0 15px;
+    }
+
+    .services {
+        grid-template-columns: 1fr;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    button {
+        max-width: 100%;
+    }
+}
+
+
+
+
+

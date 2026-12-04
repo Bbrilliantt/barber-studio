@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barber Studio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>BARBER<span>STUDIO.</span></h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#layanan">Layanan</a>
+        <a href="#kontak">Kontak</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div>
+        <p class="tagline">STYLE YOUR CONFIDENCE</p>
+        <h2>YOUR STYLE.<br>YOUR IDENTITY.</h2>
+        <p>Temukan gaya rambut terbaik yang mencerminkan kepribadianmu.</p>
+        <a href="#layanan" class="btn">LIHAT LAYANAN</a>
+    </div>
+</section>
+
+<section class="services" id="layanan">
+    <h2>Layanan Kami</h2>
+    <p>Pilih layanan terbaik untuk penampilan terbaikmu.</p>
+
+    <div class="service-container">
+        <div class="service-card">
+            <h3>Classic Haircut</h3>
+            <p>Potongan rambut klasik dan rapi.</p>
+            <h4>Rp35.000</h4>
+        </div>
+
+        <div class="service-card">
+            <h3>Hair Wash</h3>
+            <p>Rambut bersih dan segar.</p>
+            <h4>Rp15.000</h4>
+        </div>
+
+        <div class="service-card">
+            <h3>Hair Styling</h3>
+            <p>Tampilan rambut lebih stylish.</p>
+            <h4>Rp25.000</h4>
+        </div>
+    </div>
+</section>
+
+<section id="kontak">
+    <h2>Let's Get Your Style</h2>
+    <p>Kunjungi kami dan dapatkan penampilan terbaikmu.</p>
+</section>
+
+<footer>
+    <p>© 2026 Barber Studio. All Rights Reserved.</p>
+</footer>
+
+<section class="gallery" id="gallery">
+    <h2>OUR GALLERY</h2>
+    <p>Every cut tells a story.</p>
+
+    <div class="gallery-grid">
+        <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=700" alt="Barber haircut">
+        <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=700" alt="Modern haircut">
+        <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=700" alt="Barber styling">
+        <img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?w=700" alt="Barbershop style">
+    </div>
+</section>
+
+
+<section class="barber">
+    <h2>MEET OUR BARBER</h2>
+    <p>Professional hands, perfect style.</p>
+
+    <div class="barber-card">
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=700" alt="Professional barber">
+        <h3>MASTER BARBER</h3>
+        <p>Berpengalaman dalam menciptakan gaya rambut modern dan klasik.</p>
+    </div>
+</section>
+
+<section class="testimonials">
+    <h2>WHAT THEY SAY</h2>
+
+    <div class="testimonial-card">
+        <h3>★★★★★</h3>
+        <p>"Tempat nyaman, hasil potongannya rapi dan pelayanannya ramah!"</p>
+        <h4>— Customer Review</h4>
+    </div>
+</section>
+
+
+<section class="booking" id="booking">
+    <h2>BOOK YOUR APPOINTMENT</h2>
+    <p>Pesan jadwal potong rambutmu sekarang.</p>
+
+    <div class="booking-form">
+        <form id="bookingForm">
+
+            <label>Nama Lengkap</label>
+            <input type="text" id="nama" placeholder="Masukkan nama kamu" required>
+
+            <label>Nomor WhatsApp</label>
+            <input type="tel" id="nomor" placeholder="08xxxxxxxxxx" required>
+
+            <label>Pilih Layanan</label>
+           <select id="pilihanLayanan" required>
+    <option value="">-- Pilih layanan --</option>
+    <option value="Haircut|35000">Haircut - Rp35.000</option>
+    <option value="Hair Wash|15000">Hair Wash - Rp15.000</option>
+    <option value="Hair Styling|25000">Hair Styling - Rp25.000</option>
+</select>
+                
+
+            <label>Tanggal Booking</label>
+            <input type="date" id="tanggal" required>
+
+            <label>Jam Booking</label>
+            <input type="time" id="jam" required>
+
+            <button type="submit">BOOKING SEKARANG</button>
+
+        </form>
+    </div>
+</section>
+
+
+<script>
+document.getElementById("bookingForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const nama = document.getElementById("nama").value;
+    const nomor = document.getElementById("nomor").value;
+    const layanan = document.getElementById("pilihanLayanan").value;
+    const tanggal = document.getElementById("tanggal").value;
+    const jam = document.getElementById("jam").value;
+
+    if (!layanan) {
+    alert("Silakan pilih layanan terlebih dahulu!");
+    return;
+}
+
+const [namaLayanan, harga] = layanan.split("|");
+
+    const pesan =
+        "HALO BARBER STUDIO!\n\n" +
+        "Saya ingin melakukan booking:\n\n" +
+        "Nama: " + nama + "\n" +
+        "WhatsApp: " + nomor + "\n" +
+        "Layanan: " + namaLayanan + "\n" +
+        "Harga: Rp" + Number(harga).toLocaleString("id-ID") + "\n" +
+        "Tanggal: " + tanggal + "\n" +
+        "Jam: " + jam + "\n\n" +
+        "Mohon konfirmasi ketersediaan jadwal. Terima kasih!";
+
+    const nomorBarbershop = "6283870948385";
+
+const url = "https://wa.me/" + nomorBarbershop +
+    "?text=" + encodeURIComponent(pesan);
+
+window.open(url, "_blank");
+});
+</script>
+
+</body>
+</html>
